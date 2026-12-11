@@ -37,6 +37,7 @@ NOTE: unmaintained libraries are unconsidered.
 [iced]: https://iced.rs/
 [slint]: https://slint.dev/
 [gpui]: https://www.gpui.rs/
+[Parallax]: https://xuckless.github.io/parallax/
 [Freya]: https://freyaui.dev/
 [winio]: https://github.com/compio-rs/winio
 [xilem]: https://github.com/linebender/xilem
@@ -67,6 +68,7 @@ NOTE: unmaintained libraries are unconsidered.
 | [xilem]   | Apache-2.0            | winit      | Yes     | Yes | Yes   |
 | [wabou]   | Apache-2.0            | winit      | No      | No  | Yes   |
 | [gpui]    | Apache-2.0            | --         | No[^8]  | No  | No    |
+| [Parallax] | Apache-2.0 | GPUI | Yes | Yes | Yes |
 | [iced]    | MIT                   | --         | WIP[^6] | No  | No    |
 | [mirui]   | MIT                   | SDL2/embed | No      | WIP | No    |
 | [agg-gui] | MIT                   | winit      | No      | Yes | No    |
